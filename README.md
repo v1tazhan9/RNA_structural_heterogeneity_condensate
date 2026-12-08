@@ -76,9 +76,13 @@ The headers in `source_data/01_evolved RNA/CLN3_ED.fasta` (in the Mendeley datas
 
 Python 3.9 with `numpy`, `pandas`, `matplotlib`, `scipy`, and `seaborn`. ViennaRNA is required for the evolution scripts, and ImageJ/Fiji is required for the `.ijm` macros.
 
+## Authors
+
+Code written by Vita Zhang and Ian Seim.
+
 ## Citation
 
-If you use this code or data, please cite the publication (citation to be added) and the Mendeley Data dataset (DOI above).
+If you use this code or data, please cite the publication (full author list and citation to be added upon publication) and the Mendeley Data dataset: https://doi.org/10.17632/7p6tpj26n2.1
 
 ## License
 

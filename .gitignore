@@ -1,0 +1,26 @@
+# Source data are hosted on Mendeley Data (see README), not in this repository
+source_data/
+
+# Large data file (identical copy is in the Mendeley dataset:
+# source_data/06_in vitro phase separation/Whi3_CLN3_condensate/phase_separation_droplets.csv)
+phase_separation_droplets.csv
+
+# Raw data / media formats that belong in the data repository
+*.tif
+*.tiff
+*.nd2
+*.czi
+*.avi
+*.mp4
+*.mov
+*.xlsx
+*.zip
+
+# macOS metadata
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

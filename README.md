@@ -6,7 +6,7 @@ This repository contains **only the code** (analysis, RNA design, and figure-gen
 
 The source data needed to run these scripts are hosted on Mendeley Data:
 
-> **Mendeley Data DOI: [10.17632/7p6tpj26n2.1](https://doi.org/10.17632/7p6tpj26n2.1)** 
+> **Mendeley Data DOI: [10.17632/7p6tpj26n2.1](https://doi.org/10.17632/7p6tpj26n2.1)** (doi pending)
 
 To run the scripts, download the dataset and place the `source_data/` folder at the root of this repository, next to `script_final/`:
 
